@@ -95,7 +95,7 @@ You need [Singularity/Apptainer](https://apptainer.org/) (the App runs in `brain
    ./main
    ```
 
-   `main` copies the FreeSurfer license to `license.txt` in the working directory, replacing the repository's own `license.txt`. Restore it afterwards with `git checkout license.txt` and do not commit the replaced file.
+   `main` stages the FreeSurfer license as `freesurfer_license.txt` in the working directory (private, git-ignored, removed when the job ends); the repository's own `license.txt` is not touched.
 
 ## Configuration Parameters
 
